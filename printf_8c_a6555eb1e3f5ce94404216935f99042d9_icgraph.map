@@ -1,0 +1,8 @@
+<map id="putc" name="putc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="228,5,279,31"/>
+<area shape="rect" id="Node000002" href="$printf_8c.html#ab07b7ad521d2a232b3f161c25e12fbaa" title=" " alt="" coords="5,5,63,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,21,63,21,63,15,214,15"/>
+<area shape="rect" id="Node000003" href="$printf_8c.html#a264aba94dc2de676e10d74b8862b2543" title=" " alt="" coords="111,31,180,56"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,30,181,38,180,33,214,24"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="96,35,62,27,64,22,98,30"/>
+</map>

@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['n_0',['N',['../forktest_8c.html#a0240ac851181b84ac374872dc5434ee4',1,'forktest.c']]],
+  ['nbuf_1',['NBUF',['../param_8h.html#ad51e2f8dffd163c263ec676a268d0f0a',1,'param.h']]],
+  ['ncpu_2',['NCPU',['../param_8h.html#a2c4561c4c17cde39101c4e7a40d4492a',1,'param.h']]],
+  ['ndev_3',['NDEV',['../param_8h.html#aa564a41c8409694da49b0badf2bb2853',1,'param.h']]],
+  ['ndirect_4',['NDIRECT',['../fs_8h.html#acd38e9532d4b3623f844b93c012a8e06',1,'fs.h']]],
+  ['nelem_5',['NELEM',['../defs_8h.html#afacd331296c10f360da7640e0d68429f',1,'defs.h']]],
+  ['nfile_6',['NFILE',['../param_8h.html#a8485f4e81de2537e6a0935626167a775',1,'param.h']]],
+  ['nindirect_7',['NINDIRECT',['../fs_8h.html#a6d24f098ea2928d61ff80b123d761715',1,'fs.h']]],
+  ['ninode_8',['NINODE',['../param_8h.html#adabafa10c7951be7c875cd2ee212be85',1,'param.h']]],
+  ['ninodes_9',['NINODES',['../mkfs_8c.html#ad285a4c453432da6be26e87a581ee35c',1,'mkfs.c']]],
+  ['no_10',['NO',['../kbd_8h.html#a996bde01ecac342918f0a2c4e7ce7bd5',1,'kbd.h']]],
+  ['nofile_11',['NOFILE',['../param_8h.html#a80bacbaea8dd6aecf216d85d981bcb21',1,'param.h']]],
+  ['npdentries_12',['NPDENTRIES',['../mmu_8h.html#af60ee3ecbf249497d0378c97201edfe8',1,'mmu.h']]],
+  ['nproc_13',['NPROC',['../param_8h.html#a810c5b751df5bb30588613ed91095129',1,'param.h']]],
+  ['nptentries_14',['NPTENTRIES',['../mmu_8h.html#a6318b16289e829d7f9719134ba08704f',1,'mmu.h']]],
+  ['nsegs_15',['NSEGS',['../mmu_8h.html#a2fca412c6ed6584438e96f43ccce030a',1,'mmu.h']]],
+  ['numlock_16',['NUMLOCK',['../kbd_8h.html#a67aa85b3ef56be57b97e084f52621d4f',1,'kbd.h']]]
+];

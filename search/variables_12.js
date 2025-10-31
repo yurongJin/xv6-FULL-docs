@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['s_0',['s',['../structgatedesc.html#a54d731df342be3a775cc847a3dab1a53',1,'gatedesc::s'],['../structsegdesc.html#aacc67bb0857f0c77c1f8a5c9b8a1ac09',1,'segdesc::s'],['../unionheader.html#ada0c5ae5dfa476996e4c648d97758117',1,'header::s']]],
+  ['sb_1',['sb',['../mkfs_8c.html#a0248d0bac625de5a1415f2f8c91f3343',1,'sb:&#160;mkfs.c'],['../fs_8c.html#a0248d0bac625de5a1415f2f8c91f3343',1,'sb:&#160;fs.c']]],
+  ['scheduler_2',['scheduler',['../structcpu.html#aaa1510fdf8a2230c033d04e13e4fdd9e',1,'cpu']]],
+  ['second_3',['second',['../structrtcdate.html#affc39128483c500d77d1a012fe045664',1,'rtcdate']]],
+  ['shentsize_4',['shentsize',['../structelfhdr.html#aeedc5375e3f67e8dda6351e0e80b8e02',1,'elfhdr']]],
+  ['shiftcode_5',['shiftcode',['../kbd_8h.html#a2677d8ecca993f8e43c1d0ebe9703a70',1,'kbd.h']]],
+  ['shiftmap_6',['shiftmap',['../kbd_8h.html#a55259a7f990a1eec9fb901185c379d47',1,'kbd.h']]],
+  ['shnum_7',['shnum',['../structelfhdr.html#aebf9526933b9f0502bdbafacce3734c1',1,'elfhdr']]],
+  ['shoff_8',['shoff',['../structelfhdr.html#a465ccdf83d0e26d129d723a493a6e764',1,'elfhdr']]],
+  ['shstrndx_9',['shstrndx',['../structelfhdr.html#a84f3d7712c99bfea3f4be42728dc0a0e',1,'elfhdr']]],
+  ['signature_10',['signature',['../structmp.html#af2bfc400b8e6edae4c0e6ff437a2a1f4',1,'mp::signature'],['../structmpconf.html#a7bf26b6b2b09d4265ffcbdb362bc5c8b',1,'mpconf::signature'],['../structmpproc.html#a2e18fc2c01b252da2c0d671fdce95eb5',1,'mpproc::signature']]],
+  ['size_11',['size',['../unionheader.html#a70db454b20b4a40995532b7ea029a527',1,'header::size'],['../structstat.html#a4ac15b64dd4d787c59a8a687d79adb35',1,'stat::size'],['../structinode.html#a918af769c48a8ca8afac057bf83d12de',1,'inode::size'],['../structlog.html#a2257e716d4b77efd0524286cf5772a41',1,'log::size'],['../structdinode.html#a990ad8ddf5f8c051fbbe95cf550d2164',1,'dinode::size'],['../structsuperblock.html#a7c6e4d6da139ecee74eb7816d5d44fa6',1,'superblock::size']]],
+  ['specrev_12',['specrev',['../structmp.html#a0be99b736e3c6fb1f405944868674063',1,'mp']]],
+  ['ss_13',['ss',['../structtaskstate.html#afdd8f3985ac7ae69fc67c19d65653f12',1,'taskstate::ss'],['../structtrapframe.html#aa9c9b52b242d4f42fe4252e26b655bf6',1,'trapframe::ss']]],
+  ['ss0_14',['ss0',['../structtaskstate.html#a574e97ea3fd87f314da88afec3c6f574',1,'taskstate']]],
+  ['ss1_15',['ss1',['../structtaskstate.html#ac70c36414956cfee04c733a5b530d8ef',1,'taskstate']]],
+  ['ss2_16',['ss2',['../structtaskstate.html#a573d8f57ef11630e782d8b7c924f28ce',1,'taskstate']]],
+  ['start_17',['start',['../structlog.html#a28d847dd722497fa3497b14f68267618',1,'log']]],
+  ['started_18',['started',['../structcpu.html#a869f6e0e1dbf69de0bdb3546f981847f',1,'cpu']]],
+  ['state_19',['state',['../structproc.html#a0f2fe91548a1382672ae26e29ca9e736',1,'proc']]],
+  ['stdout_20',['stdout',['../usertests_8c.html#adc9da8a05ab98e52153fe99402f93613',1,'usertests.c']]],
+  ['symbols_21',['symbols',['../sh_8c.html#ab385d981fc73a48a1b732173200f46e5',1,'sh.c']]],
+  ['syscalls_22',['syscalls',['../syscall_8c.html#a4f7795aa2ddb2ac8fcb226bca4b1523c',1,'syscall.c']]],
+  ['sz_23',['sz',['../structproc.html#a6e67042bb361124ff287af88efc33e00',1,'proc']]]
+];

@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['fdalloc_0',['fdalloc',['../sysfile_8c.html#a1b57c0b75fa116d75720eae2c096e24d',1,'sysfile.c']]],
+  ['fetchint_1',['fetchint',['../defs_8h.html#ab8c95490fad429ac2701653041f2efcf',1,'fetchint(uint, int *):&#160;syscall.c'],['../syscall_8c.html#a918cadc6c55aa7ac38982659c27a3a75',1,'fetchint(uint addr, int *ip):&#160;syscall.c']]],
+  ['fetchstr_2',['fetchstr',['../defs_8h.html#a386d969a02c926521cf2e1816069a4dc',1,'fetchstr(uint, char **):&#160;syscall.c'],['../syscall_8c.html#ace37b4584713ab6bda44a282a298961f',1,'fetchstr(uint addr, char **pp):&#160;syscall.c']]],
+  ['filealloc_3',['filealloc',['../defs_8h.html#ac56b15561658d0e74ce1c53309b8f97d',1,'filealloc(void):&#160;file.c'],['../file_8c.html#ac56b15561658d0e74ce1c53309b8f97d',1,'filealloc(void):&#160;file.c']]],
+  ['fileclose_4',['fileclose',['../defs_8h.html#ac865ee0b2d70f753d61d1fefef9de0f6',1,'fileclose(struct file *):&#160;file.c'],['../file_8c.html#ae557c81ab89c24219146144bb6adaa2c',1,'fileclose(struct file *f):&#160;file.c']]],
+  ['filedup_5',['filedup',['../defs_8h.html#a67aac4011147fe1ec585211e23580721',1,'filedup(struct file *):&#160;file.c'],['../file_8c.html#a9ef0346d08d8ed79ce2a9c03f9a4b4b2',1,'filedup(struct file *f):&#160;file.c']]],
+  ['fileinit_6',['fileinit',['../defs_8h.html#a66bb5a4b304ea0f851dd999fc8195fa4',1,'fileinit(void):&#160;file.c'],['../file_8c.html#a66bb5a4b304ea0f851dd999fc8195fa4',1,'fileinit(void):&#160;file.c']]],
+  ['fileread_7',['fileread',['../defs_8h.html#a6bd1db179155944c9d1fbc89d8b7b162',1,'fileread(struct file *, char *, int n):&#160;file.c'],['../file_8c.html#a1dc8c87c7e48bdaaf98e9c7047928f29',1,'fileread(struct file *f, char *addr, int n):&#160;file.c']]],
+  ['filestat_8',['filestat',['../defs_8h.html#ac4979f97957194db01001985b1bfa84e',1,'filestat(struct file *, struct stat *):&#160;file.c'],['../file_8c.html#afff8e849fa54dea2a5a27dbb97474607',1,'filestat(struct file *f, struct stat *st):&#160;file.c']]],
+  ['filewrite_9',['filewrite',['../file_8c.html#ab8de757a0a9f58dcc6511ea5e46ebb88',1,'filewrite(struct file *f, char *addr, int n):&#160;file.c'],['../defs_8h.html#a90e8980df48fa900fc33de53448a2e18',1,'filewrite(struct file *, char *, int n):&#160;file.c']]],
+  ['fill_5frtcdate_10',['fill_rtcdate',['../lapic_8c.html#adae151c57817059d33641c5362deb594',1,'lapic.c']]],
+  ['fmtname_11',['fmtname',['../ls_8c.html#a15512ff8353c0ce78158e6c9cdf2a24c',1,'ls.c']]],
+  ['fork_12',['fork',['../defs_8h.html#acd2e1ded4bb6fce4500438bf928330f4',1,'fork(void):&#160;proc.c'],['../proc_8c.html#acd2e1ded4bb6fce4500438bf928330f4',1,'fork(void):&#160;proc.c'],['../user_8h.html#acd2e1ded4bb6fce4500438bf928330f4',1,'fork(void):&#160;proc.c']]],
+  ['fork1_13',['fork1',['../sh_8c.html#a7ae98824a008ffbc5506060227b6faa0',1,'sh.c']]],
+  ['forkret_14',['forkret',['../proc_8c.html#a11c5d62d28e8121e75235d361158156e',1,'proc.c']]],
+  ['forktest_15',['forktest',['../usertests_8c.html#a0ef8ccf57bc8c491407ec513b234f83c',1,'forktest(void):&#160;usertests.c'],['../forktest_8c.html#a0ef8ccf57bc8c491407ec513b234f83c',1,'forktest(void):&#160;forktest.c']]],
+  ['fourfiles_16',['fourfiles',['../usertests_8c.html#a77a4432bc67dfb513f1c1d698c2c4ea6',1,'usertests.c']]],
+  ['fourteen_17',['fourteen',['../usertests_8c.html#abf4af50e65630225208fef177e267efb',1,'usertests.c']]],
+  ['free_18',['free',['../umalloc_8c.html#adebb229f063e66907017098087cbe791',1,'free(void *ap):&#160;umalloc.c'],['../user_8h.html#af07d89f5ceaea0c7c8252cc41fd75f37',1,'free(void *):&#160;umalloc.c']]],
+  ['freerange_19',['freerange',['../kalloc_8c.html#adeb1e621acdd949dffd5a054a43d1d89',1,'kalloc.c']]],
+  ['freevm_20',['freevm',['../defs_8h.html#af24cf1756e19afd8be8c95d02262cf3a',1,'freevm(pde_t *):&#160;vm.c'],['../vm_8c.html#aa883924e2f068c520b695cdc168e1603',1,'freevm(pde_t *pgdir):&#160;vm.c']]],
+  ['fsfull_21',['fsfull',['../usertests_8c.html#a37568127a326729b0576444a4a4509e1',1,'usertests.c']]],
+  ['fstat_22',['fstat',['../user_8h.html#a649aa32ddc94f9b64c3fa27dc9724459',1,'user.h']]]
+];

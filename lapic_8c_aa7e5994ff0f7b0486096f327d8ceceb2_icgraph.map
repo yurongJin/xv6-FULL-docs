@@ -1,0 +1,8 @@
+<map id="cmos_read" name="cmos_read">
+<area shape="rect" id="Node000001" title=" " alt="" coords="279,5,372,31"/>
+<area shape="rect" id="Node000002" href="$lapic_8c.html#a7247ece9501e31d62cffad46ec33d7af" title=" " alt="" coords="5,5,92,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="265,21,92,21,92,15,265,15"/>
+<area shape="rect" id="Node000003" href="$lapic_8c.html#adae151c57817059d33641c5362deb594" title=" " alt="" coords="140,31,231,56"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,31,232,38,231,33,265,26"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="126,35,92,29,93,23,127,30"/>
+</map>

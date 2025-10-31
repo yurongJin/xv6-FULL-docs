@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['uart_0',['uart',['../uart_8c.html#a02295489833fa952ef27ab065d651539',1,'uart.c']]],
+  ['uart_2ec_1',['uart.c',['../uart_8c.html',1,'']]],
+  ['uartgetc_2',['uartgetc',['../uart_8c.html#a5f657885edba4a92b0a7eebb60f43f22',1,'uart.c']]],
+  ['uartinit_3',['uartinit',['../defs_8h.html#a79fa7b73d0d61fdd15d30768a395437d',1,'uartinit(void):&#160;uart.c'],['../uart_8c.html#a79fa7b73d0d61fdd15d30768a395437d',1,'uartinit(void):&#160;uart.c']]],
+  ['uartintr_4',['uartintr',['../uart_8c.html#aa64047002b0e84e2611ebf7dc46b7c99',1,'uartintr(void):&#160;uart.c'],['../defs_8h.html#aa64047002b0e84e2611ebf7dc46b7c99',1,'uartintr(void):&#160;uart.c']]],
+  ['uartputc_5',['uartputc',['../uart_8c.html#a55840fa098ac21df6535d6ac91956d07',1,'uartputc(int c):&#160;uart.c'],['../defs_8h.html#a571626618a1f05ff6854802e936845d6',1,'uartputc(int):&#160;uart.c']]],
+  ['uchar_6',['uchar',['../types_8h.html#a65f85814a8290f9797005d3b28e7e5fc',1,'types.h']]],
+  ['uint_7',['uint',['../types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14',1,'types.h']]],
+  ['uio_8',['uio',['../usertests_8c.html#a6888f9f6d973f81f73091d1530ad212b',1,'usertests.c']]],
+  ['ulib_2ec_9',['ulib.c',['../ulib_8c.html',1,'']]],
+  ['ulib_2ed_10',['ulib.d',['../ulib_8d.html',1,'']]],
+  ['umalloc_2ec_11',['umalloc.c',['../umalloc_8c.html',1,'']]],
+  ['umalloc_2ed_12',['umalloc.d',['../umalloc_8d.html',1,'']]],
+  ['uninit_13',['uninit',['../usertests_8c.html#a7def0d79bfddb934aaf3fe627c97daf3',1,'usertests.c']]],
+  ['unlink_14',['unlink',['../user_8h.html#a4ade26dbdb332f64c44daf49ba949ff4',1,'user.h']]],
+  ['unlinkread_15',['unlinkread',['../usertests_8c.html#a3331ced6fb67502a2e5277260d4f5aec',1,'usertests.c']]],
+  ['unused_16',['UNUSED',['../proc_8h.html#aa1ced7d2b60040fded3fa873d0c03ba7aa09b651ef326a9d8efcee5cc5b720ab4',1,'proc.h']]],
+  ['uptime_17',['uptime',['../user_8h.html#ab637d1dd2fecad1cb0c91a42597a8dbc',1,'user.h']]],
+  ['use_5flock_18',['use_lock',['../kalloc_8c.html#a37d4eb2590728645fea0e2da2b94e210',1,'kalloc.c']]],
+  ['user_2eh_19',['user.h',['../user_8h.html',1,'']]],
+  ['userinit_20',['userinit',['../proc_8c.html#a81c8a6a0cae413bc81aa223f7f7b7205',1,'userinit(void):&#160;proc.c'],['../defs_8h.html#a81c8a6a0cae413bc81aa223f7f7b7205',1,'userinit(void):&#160;proc.c']]],
+  ['usertests_2ec_21',['usertests.c',['../usertests_8c.html',1,'']]],
+  ['ushort_22',['ushort',['../types_8h.html#ab95f123a6c9bcfee6a343170ef8c5f69',1,'types.h']]],
+  ['usys_2es_23',['usys.S',['../usys_8S.html',1,'']]],
+  ['uva2ka_24',['uva2ka',['../defs_8h.html#a082f50617d3c87d732157c60daed00ce',1,'uva2ka(pde_t *, char *):&#160;vm.c'],['../vm_8c.html#a3436a3bf222c074c4ed4d985f0c1ecef',1,'uva2ka(pde_t *pgdir, char *uva):&#160;vm.c']]]
+];

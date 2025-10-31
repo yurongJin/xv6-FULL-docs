@@ -1,0 +1,16 @@
+<map id="cmostime" name="cmostime">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,80,92,105"/>
+<area shape="rect" id="Node000002" href="$lapic_8c.html#aa7e5994ff0f7b0486096f327d8ceceb2" title=" " alt="" coords="279,55,372,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,77,140,65,204,60,265,61,265,66,204,65,140,70,87,83"/>
+<area shape="rect" id="Node000006" href="$lapic_8c.html#adae151c57817059d33641c5362deb594" title=" " alt="" coords="140,80,231,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="92,90,126,90,126,95,92,95"/>
+<area shape="rect" id="Node000007" href="$string_8c.html#aa70027bbf4ef8a7388150c5b374f9b16" title=" " alt="" coords="143,129,227,155"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="85,103,137,122,136,127,84,108"/>
+<area shape="rect" id="Node000003" href="$x86_8h.html#a2866d9720d8f4b0e23530f79171dfba9" title=" " alt="" coords="446,5,489,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="362,52,432,27,434,32,363,57"/>
+<area shape="rect" id="Node000004" href="$lapic_8c.html#ae0ac6441d1d76d8ef821cdbbc6b6fc2f" title=" " alt="" coords="420,55,515,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="372,65,406,65,406,70,372,70"/>
+<area shape="rect" id="Node000005" href="$x86_8h.html#ae83f752beecce9c8f6f8711ff936377f" title=" " alt="" coords="442,104,493,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="363,78,430,101,428,106,362,83"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="230,82,265,76,266,81,231,87"/>
+</map>

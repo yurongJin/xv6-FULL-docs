@@ -1,0 +1,9 @@
+<map id="uartputc" name="uartputc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,81,80"/>
+<area shape="rect" id="Node000002" href="$x86_8h.html#a2866d9720d8f4b0e23530f79171dfba9" title=" " alt="" coords="155,5,198,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,52,142,28,144,33,79,57"/>
+<area shape="rect" id="Node000003" href="$lapic_8c.html#ae0ac6441d1d76d8ef821cdbbc6b6fc2f" title=" " alt="" coords="129,55,224,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="81,65,116,65,116,70,81,70"/>
+<area shape="rect" id="Node000004" href="$x86_8h.html#ae83f752beecce9c8f6f8711ff936377f" title=" " alt="" coords="151,104,202,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="79,78,139,100,137,105,77,83"/>
+</map>

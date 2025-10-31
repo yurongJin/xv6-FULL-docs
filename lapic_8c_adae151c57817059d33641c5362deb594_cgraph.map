@@ -1,0 +1,11 @@
+<map id="fill_rtcdate" name="fill_rtcdate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,96,80"/>
+<area shape="rect" id="Node000002" href="$lapic_8c.html#aa7e5994ff0f7b0486096f327d8ceceb2" title=" " alt="" coords="144,55,237,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,65,130,65,130,70,96,70"/>
+<area shape="rect" id="Node000003" href="$x86_8h.html#a2866d9720d8f4b0e23530f79171dfba9" title=" " alt="" coords="311,5,354,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="227,52,297,27,299,32,229,57"/>
+<area shape="rect" id="Node000004" href="$lapic_8c.html#ae0ac6441d1d76d8ef821cdbbc6b6fc2f" title=" " alt="" coords="285,55,380,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="238,65,272,65,272,70,238,70"/>
+<area shape="rect" id="Node000005" href="$x86_8h.html#ae83f752beecce9c8f6f8711ff936377f" title=" " alt="" coords="307,104,358,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="229,78,295,101,293,106,227,83"/>
+</map>
